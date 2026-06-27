@@ -1,0 +1,281 @@
+[
+ {
+  "cluster": "payoff-geometry",
+  "title": "Dynamic Strategies for Asset Allocation",
+  "authors": "André F. Perold & William F. Sharpe",
+  "year": "1988",
+  "venue": "Financial Analysts Journal, Vol. 44, No. 1 (Jan–Feb 1988), pp. 16–27 (1995년 FAJ 50주년호 51(1)에 재수록)",
+  "keyClaim": "세 가지 리밸런싱 규율(buy-and-hold=선형, constant-mix=오목, CPPI=볼록)을 페이오프 곡선으로 정식화. Constant-mix는 약세에 매수·강세에 매도(역추세)하여 '시장의 변동성을 파는' 오목 페이오프를 가지며, 반전(평균회귀)이 잦은 장에서 우월하지만 한 방향 추세장에서는 buy-and-hold 대비 열위. CPPI는 floor 위 cushion의 배수만큼 위험자산을 보유해 강세 매수·약세 매도(추세추종)하는 볼록 페이오프로, 하락추세를 방어하나 횡보장에서 비싸게 사고 싸게 팔아 손실. '어떤 전략도 모든 장세를 지배하지 않는다'가 핵심 결론.",
+  "relevance": "사용자의 계단하락/휩쏘 우려를 정면으로 진단하는 기준 논문. constant-mix가 '떨어지는 칼날을 계속 매수'하는 것은 버그가 아니라 오목 페이오프의 본질이며, 추세장에서의 손실은 구조적임을 명시. 동시에 휩쏘(반전)가 잦은 횡보장에서는 오히려 constant-mix가 이긴다는 점도 같은 프레임에서 도출됨."
+ },
+ {
+  "cluster": "payoff-geometry",
+  "title": "Simplifying Portfolio Insurance",
+  "authors": "Fischer Black & Robert W. Jones",
+  "year": "1987",
+  "venue": "The Journal of Portfolio Management, Vol. 14, No. 1 (Fall 1987), pp. 48–51",
+  "keyClaim": "CPPI를 단순한 룰로 정식화: 위험자산 익스포저 = 승수(m) × cushion(자산가치 − floor). 시장이 오르면 cushion이 커져 위험자산을 늘리고, 내리면 cushion이 줄어 자동으로 위험자산을 줄여 floor 아래로 떨어지지 않게 설계(연속거래·확산과정 가정 하).",
+  "relevance": "계단식 우하향에 대한 직접적 대안. constant-mix와 정반대로 하락 시 매도해 디리스킹하므로 지속 하락에서 현금쿠션 소진 대신 floor를 방어. 단, 횡보장에서는 사용자가 우려하는 휩쏘 손실을 오히려 더 키우는 거울 약점을 가짐."
+ },
+ {
+  "cluster": "payoff-geometry",
+  "title": "TIPP: Insurance Without Complexity",
+  "authors": "Tony Estep & Mark Kritzman",
+  "year": "1988",
+  "venue": "The Journal of Portfolio Management, Vol. 14, No. 4 (Summer 1988), pp. 38–42",
+  "keyClaim": "TIPP(Time-Invariant Portfolio Protection)는 CPPI의 변형으로, floor를 '자산 고점의 일정 비율'로 래칫(ratchet)업하여 원금뿐 아니라 중간에 쌓인 이익까지 보호. floor는 절대 하향하지 않음.",
+  "relevance": "계단하락 방어를 강화하는 옵션. 고점 대비 floor를 끌어올려 추세 하락에서 이미 확보한 이익을 잠금. 트레이드오프는 더 보수적이어서 현금비중↑(cash drag)·상승장 참여율↓로 횡보·약상승장에서 기회비용이 큼."
+ },
+ {
+  "cluster": "payoff-geometry",
+  "title": "Replicating Options with Positions in Stock and Cash",
+  "authors": "Mark Rubinstein & Hayne E. Leland",
+  "year": "1981",
+  "venue": "Financial Analysts Journal, Vol. 37, No. 4 (1981), pp. 63–72",
+  "keyClaim": "주식과 현금의 동적 비중조절로 풋옵션(보호적 풋)의 페이오프를 복제할 수 있음을 보임 — 옵션기반 포트폴리오보험(OBPI)의 이론적 토대. 합성 풋은 볼록·convex 페이오프로 하방을 제한.",
+  "relevance": "CPPI/TIPP의 볼록 방어가 어디서 유래하는지(합성 풋=볼록성 매수)를 설명하는 원천 문헌. 사용자가 '계단하락 방어'를 원한다면 본질적으로 볼록성(옵션성)을 사야 하며, 그 대가가 시간가치(횡보 손실)임을 이론적으로 규정."
+ },
+ {
+  "cluster": "payoff-geometry",
+  "title": "Constant Proportion Portfolio Insurance in the Presence of Jumps in Asset Prices",
+  "authors": "Rama Cont & Peter Tankov",
+  "year": "2009",
+  "venue": "Mathematical Finance, Vol. 19, No. 3 (2009), pp. 379–401",
+  "keyClaim": "연속거래·확산 가정에서는 CPPI에 하방위험이 없지만, 자산가격에 점프(불연속 급락)가 있으면 floor를 깨는 'gap risk'가 존재하며 승수(m)가 클수록 커짐. floor 돌파확률·기대손실·손실분포의 해석적 표현을 도출하고 위험회피도에 맞춘 승수 조정 기준과 옵션 헤지를 제시.",
+  "relevance": "constant-mix→CPPI 전환의 숨은 비용을 정량화. 계단하락이 '점프형 폭락'이면 CPPI도 리밸런싱 전에 floor를 깨질 수 있어 방어가 보장되지 않음. 승수를 낮추면 gap risk는 줄지만 상승 참여도 줄어드는 트레이드오프를 명시 — 단순히 CPPI로 갈아타면 끝이 아님을 경고."
+ },
+ {
+  "cluster": "vol-harvesting",
+  "title": "Diversification Returns and Asset Contributions",
+  "authors": "David G. Booth, Eugene F. Fama",
+  "year": "1992",
+  "venue": "Financial Analysts Journal, Vol. 48, No. 3, pp. 26-32",
+  "keyClaim": "각 자산을 일정 비중으로 유지하는 포트폴리오의 복리수익률은 개별 자산 복리수익률의 가중평균보다 크며, 그 초과분이 'diversification return'이다. 분산이 클수록, 상관이 낮을수록 이 항이 커진다. 리밸런싱 보너스 공식의 원형(原型)을 제시.",
+  "relevance": "사용자가 검증 중인 50:50 정적비중의 '리밸런싱이 만드는 추가수익'의 이론적 정당화. 단, 이 효과는 '일정 비중 유지(=리밸런싱)'를 전제로 하므로, 비중을 되돌리는 행위(하락시 매수/상승시 매도) 그 자체가 수익원임을 시사한다(횡보·진동 구간에서 유리)."
+ },
+ {
+  "cluster": "vol-harvesting",
+  "title": "Diversification Return, Portfolio Rebalancing, and the Commodity Return Puzzle",
+  "authors": "Scott Willenbrock",
+  "year": "2011",
+  "venue": "Financial Analysts Journal, Vol. 67, No. 4, pp. 42-49",
+  "keyClaim": "diversification return의 원천은 '분산 감소'가 아니라 '리밸런싱' 그 자체다. 비중상 상대적으로 오른 자산을 팔고 떨어진 자산을 사는 강제 역추세(contrarian) 매매가 수익을 만든다. 무상관·등분산 자산일수록 효과가 크다.",
+  "relevance": "사용자가 인용한 Perold-Sharpe의 'concave/contrarian, short the trend' 성질을 정량적으로 뒷받침. 핵심 통찰: 리밸런싱 보너스는 본질적으로 '평균회귀 베팅'이므로, 진동(휩쏘)이 잦은 횡보장에서는 수익원이 되지만 추세장에서는 작동 방향이 반대로 뒤집힌다."
+ },
+ {
+  "cluster": "vol-harvesting",
+  "title": "The Strategic and Tactical Value of Commodity Futures",
+  "authors": "Claude B. Erb, Campbell R. Harvey",
+  "year": "2006",
+  "venue": "Financial Analysts Journal, Vol. 62, No. 2, pp. 69-97",
+  "keyClaim": "개별 상품선물의 평균 초과수익은 거의 0에 가깝고 서로 상관도 낮지만, 일정 비중으로 리밸런싱한 바스켓의 초과수익은 주식 수준에 이를 수 있다 — 그 차이의 상당부분이 diversification/rebalancing return이다.",
+  "relevance": "리밸런싱 보너스가 '개별 자산 수익이 0이어도' 발생할 수 있다는 가장 유명한 실증 사례. 단, 이는 다수의 저상관·고변동 자산을 전제로 하며, 2자산 50:50 구조에서는 (가중평균분산 − 포트분산) 항이 작아 보너스가 제한적임을 역으로 시사한다."
+ },
+ {
+  "cluster": "vol-harvesting",
+  "title": "Optimal Investment Strategy for Risky Assets",
+  "authors": "Sergei Maslov, Yi-Cheng Zhang",
+  "year": "1998",
+  "venue": "International Journal of Theoretical and Applied Finance, Vol. 1, No. 3, pp. 377-387",
+  "keyClaim": "곱셈적 브라운운동을 따르는 자산에 대해 장기 성장률을 최대화하는 위험자산 비중(고정비율)을 도출. 자산의 평균수익뿐 아니라 '변동성'이 최적 비중을 결정하는 양(+)의 요소가 된다(Shannon's Demon / volatility pumping의 수학적 정식화).",
+  "relevance": "'개별 자산이 제자리여도 변동성만으로 성장이 가능'하다는 볼륨 펌핑의 이론적 핵심. 횡보+고변동 환경에서 정적비중 리밸런싱이 왜 수익을 내는지 설명하지만, 동시에 i.i.d.·로그정규(평균회귀적) 가정에 의존한다는 점에서 지속 추세에서의 실패를 예고한다."
+ },
+ {
+  "cluster": "vol-harvesting",
+  "title": "Stochastic Portfolio Theory: an Overview (및 단행본 Stochastic Portfolio Theory, Springer, 2002)",
+  "authors": "Robert Fernholz, Ioannis Karatzas",
+  "year": "2009",
+  "venue": "Handbook of Numerical Analysis, Vol. 15 (Mathematical Modeling and Numerical Methods in Finance), pp. 89-167",
+  "keyClaim": "포트폴리오 성장률은 구성종목 성장률뿐 아니라 '초과성장률(excess growth rate)'에 의존하며, 이 항은 종목들의 분산·공분산으로 결정된다. 비중을 분산시키고 고변동 종목을 일정 비중으로 보유·리밸런싱하면 초과성장률이 양(+)이 되어 시장을 초과할 수 있다(functionally generated portfolios).",
+  "relevance": "리밸런싱 보너스를 연속시간·엄밀 확률론으로 일반화한 가장 권위 있는 프레임워크. excess growth rate = (가중평균분산 − 포트분산)/2 형태로, 사용자가 든 공식과 정확히 대응한다. 다변량·저상관 구조에서 보너스가 커짐을 이론적으로 보장하지만, 마찰(거래비용)·추세는 별도 항으로 분리되어 자동으로 보호해주지 않는다."
+ },
+ {
+  "cluster": "vol-harvesting",
+  "title": "Disentangling Rebalancing Return",
+  "authors": "Winfried G. Hallerbach",
+  "year": "2014",
+  "venue": "Journal of Asset Management, Vol. 15, No. 5, pp. 301-316",
+  "keyClaim": "리밸런싱 포트폴리오의 대(對)시장 초과수익을 세 항으로 분해: (1) volatility return(분산에서 오는 양의 항), (2) dispersion return, (3) drift return. drift return은 자산 간 추세/수익 격차가 지속될 때 음(−)이 된다.",
+  "relevance": "사용자 우려(계단하락)의 직격 분석. 정적비중 리밸런싱이 '분산 항'으로 버는 동안 '드리프트 항'에서 잃는다 — 한 자산이 일방적으로 우하향(추세 지속)하면 drift 항이 음으로 커져 전체 보너스를 잠식한다. 약점이 공식 어디에서 발생하는지 정확히 지목."
+ },
+ {
+  "cluster": "vol-harvesting",
+  "title": "The Limitations of Diversification Return",
+  "authors": "Donald R. Chambers, John S. Zdanowicz",
+  "year": "2014",
+  "venue": "The Journal of Portfolio Management, Vol. 40, No. 4, pp. 65-76",
+  "keyClaim": "diversification return은 '기대가치(expected value)를 늘리는 진짜 추가수익원이 아니다.' 리밸런싱에서 나오는 어떤 향상도 분산 감소가 아니라 '평균회귀(mean-reversion)'에서 비롯된다. 평균회귀가 없으면 보너스도 없다.",
+  "relevance": "가장 중요한 트레이드오프 근거. 50:50 정적비중의 '공짜 점심'이라는 인식을 반박하고, 보너스가 '평균회귀에 대한 암묵적 베팅'임을 명시한다. 따라서 계단식 우하향(평균회귀가 깨진 추세)에서는 보너스가 사라지거나 음(−)이 되는 것이 당연한 귀결임을 이론으로 확정."
+ },
+ {
+  "cluster": "vol-harvesting",
+  "title": "What Does Rebalancing Really Achieve?",
+  "authors": "Keith Cuthbertson, Simon Hayley, Nick Motson, Dirk Nitzsche",
+  "year": "2016",
+  "venue": "International Journal of Finance & Economics, Vol. 21, No. 3, pp. 224-240",
+  "keyClaim": "문헌이 '리밸런싱 수익'과 '분산 수익'을 혼동해왔다. 무한 시계(asymptotic)에서의 리밸런싱 우위는 유한 시계(현실)에서의 성과를 과장하며, 일부 주장은 오해의 소지가 있다(이론·시뮬레이션으로 입증).",
+  "relevance": "유한 보유기간에서 리밸런싱 보너스가 신뢰성 있게 실현되지 않을 수 있음을 경고. 사용자가 백테스트/실전에서 보는 '휩쏘 비용 잡음'과 '추세장 손실'이 장기 점근 공식과 괴리되는 이유를 설명. 약점을 '구현·시계' 차원에서 보강."
+ },
+ {
+  "cluster": "vol-harvesting",
+  "title": "Analysis of the rebalancing frequency in log-optimal portfolio selection",
+  "authors": "Daniel Kuhn, David G. Luenberger",
+  "year": "2010",
+  "venue": "Quantitative Finance, Vol. 10, No. 2, pp. 221-234",
+  "keyClaim": "리밸런싱 빈도를 모수로 하는 로그최적 포트폴리오 문제 분석. 거래비용이 없고 리밸런싱 주기가 약 1년 이내면 연속 리밸런싱이 이산 대비 약간만 우월하다. 거래비용이 있으면 고빈도 리밸런싱은 성과를 깎고, 저빈도는 시장 변화에 둔감해진다.",
+  "relevance": "휩쏘/거래비용 잡음 약점의 직접 처방. 밴드 폭과 리밸런싱 빈도를 어떻게 잡아야 변동성 수확과 거래비용이 균형을 이루는지에 대한 이론적 근거 — 사용자의 ±10% 밴드 설계 검증·튜닝에 활용 가능."
+ },
+ {
+  "cluster": "no-trade-bands",
+  "title": "Capital Market Equilibrium with Transaction Costs",
+  "authors": "George M. Constantinides",
+  "year": "1986",
+  "venue": "Journal of Political Economy, 94(4), 842–862 (검증됨: JSTOR 1833205, RePEc ucp/jpolec v94y1986i4p842-62, doi 10.1086/261410)",
+  "keyClaim": "비례적 거래비용하 2자산 동태적 포트폴리오 모델에서 최적해는 '무거래 영역'을 형성하며, 거래는 그 경계에서만 발생한다. 무거래 영역은 작은 거래비용에도 놀랍도록 넓고, 목표비중에서의 이탈에 따른 효용 손실은 2차(second-order)라 무시할 만하다 → 투자자는 거래의 빈도와 규모를 크게 줄이는 방식으로 거래비용에 적응한다.",
+  "relevance": "휩쏘 약점의 이론적 근거이자 해법. 50:50 목표를 '점'으로 보고 ±10% 밴드로만 관리하면 횡보장에서 밴드 부근을 오갈 때마다 비용이 새지만, 이 논문은 '효용 손실이 2차이므로 밴드를 더 넓게 두고 드리프트를 용인해도 거의 손해가 없다'는 점을 증명한다. 즉 휩쏘 잡음은 밴드 폭을 키워 구조적으로 제거 가능하다."
+ },
+ {
+  "cluster": "no-trade-bands",
+  "title": "Portfolio Selection with Transaction Costs",
+  "authors": "Mark H. A. Davis & Andrew R. Norman",
+  "year": "1990",
+  "venue": "Mathematics of Operations Research, 15(4), 676–713 (검증됨: INFORMS doi 10.1287/moor.15.4.676)",
+  "keyClaim": "소비-투자 동시 최적화를 자유경계문제(free boundary problem)로 정식화. 최적 매수·매도는 (현금, 주식) 2차원 상태가 쐐기형(wedge) 무거래 영역의 경계에 닿는 순간의 '국소시간(local time)'으로만 이루어진다. 즉 경계를 넘지 않는 한 거래하지 않고, 넘으면 경계로 되돌리는 최소 거래만 한다.",
+  "relevance": "Constantinides의 무거래 영역을 엄밀한 확률제어로 특성화. '경계까지만 최소 거래(reflect-to-boundary)'라는 규칙은 사용자의 ±10% 밴드 트리거의 정식 일반화로, 횡보 휩쏘에서 풀-리밸런스(목표 복귀) 대신 '밴드 가장자리로만 부분 복귀'하면 거래량·비용을 더 줄일 수 있음을 시사한다."
+ },
+ {
+  "cluster": "no-trade-bands",
+  "title": "Optimal Portfolio Management with Transaction Costs and Capital Gains Taxes",
+  "authors": "Hayne E. Leland",
+  "year": "1999/2000 (워킹페이퍼)",
+  "venue": "Working Paper / Technical Report, Haas School of Business, UC Berkeley — 주의: 동료심사 저널 게재본이 아닌 워킹페이퍼임 (검증됨: ResearchGate 247070771, 다수 후속논문이 working paper로 인용)",
+  "keyClaim": "고정 목표비중을 유지하려는 투자자에게 비례 거래비용을 도입하면 Davis-Norman과 같은 국소시간형 무거래 영역 해가 나오고, 여기에 '자본이득세'를 추가하면 밴드가 비대칭으로 변형된다 — 미실현이익이 있는 자산은 매도시 세금이 발생하므로 매도 경계가 더 멀어진다(세금-인지 밴드).",
+  "relevance": "계단하락 후 반등/상승 구간의 약점에 직결. constant-mix는 상승시 주식을 매도해 추세를 거스르는데, 과세계좌에서는 그때마다 실현이익 세금이 거래비용처럼 작동한다. Leland의 세금-인지 무거래 밴드는 상승 국면의 불필요한 과세 매도를 늦춰 세후 성과 누수와 휩쏘 비용을 함께 줄인다."
+ },
+ {
+  "cluster": "no-trade-bands",
+  "title": "Optimal Rebalancing for Institutional Portfolios",
+  "authors": "Walter Sun, Ayres Fan, Li-Wei Chen, Tom Schouwenaars & Marius A. Albota",
+  "year": "2006",
+  "venue": "The Journal of Portfolio Management, 32(2), 33–43 (검증됨: jpm.pm-research.com/content/32/2/33, SSRN 639284) — ※ 클러스터 브리프가 'Kritzman의 DP 논문'으로 지목한 JPM의 동태계획법 논문은 실제로는 이 Sun et al.(2006)임",
+  "keyClaim": "리밸런싱 비용을 '거래비용 차감 후 위험조정수익(certainty equivalent)'으로 정량화하고, cost-to-go 함수를 동태계획법(DP)으로 최소화하는 최적 정책을 도출. 몬테카를로에서 월/분기/연/5% 톨러런스 룰을 모두 능가하며 모델오차에 대한 강건성도 보임.",
+  "relevance": "단순 ±10% 밴드는 '추적오차'와 '비용'을 명시적으로 저울질하지 않는다. 이 DP 프레임은 비용 대비 위험을 최적화해 횡보(휩쏘)에서는 더 넓게, 위험 이탈이 큰 국면에서는 더 좁게 작동하는 상태의존적 무거래 영역을 만든다 — 휩쏘 비용과 추세 이탈을 동시에 비용항으로 처리."
+ },
+ {
+  "cluster": "no-trade-bands",
+  "title": "Optimal Rebalancing: A Scalable Solution",
+  "authors": "Mark Kritzman, Simon Myrgren & Sébastien Page",
+  "year": "2009",
+  "venue": "Journal of Investment Management, 7(1), First Quarter 2009 (검증됨: joim.com/issue/2009q1, SSRN 1340013) — ※ 브리프의 'Journal of Portfolio Management'은 오기; 실제 게재지는 Journal of Investment Management. 선행 MIT 워킹페이퍼 'Portfolio Rebalancing: A Test of the Markowitz–Van Dijk Heuristic'(SSRN 976072)도 존재",
+  "keyClaim": "DP는 최적이지만 자산 수가 늘면 차원의 저주로 계산 불가. 저자들은 Markowitz–Van Dijk 2차(quadratic) 휴리스틱을 적용해 DP 해에 거의 근접하면서 수백 개 자산까지 확장 가능함을 보임.",
+  "relevance": "DP식 '비용-추적오차 최적 무거래 영역'을 다자산 실무로 옮기는 다리. 사용자가 향후 50:50을 넘어 다자산으로 확장할 때, 휩쏘를 줄이는 최적 밴드를 실제로 계산·운용 가능하게 한다."
+ },
+ {
+  "cluster": "no-trade-bands",
+  "title": "Opportunistic Rebalancing: A New Paradigm for Wealth Managers",
+  "authors": "Gobind Daryanani",
+  "year": "2008 (2008년 1월호)",
+  "venue": "Journal of Financial Planning, January 2008 (검증됨: FPA Journal, JAN08-opportunistic-rebalancing-new-paradigm)",
+  "keyClaim": "'자주 들여다보되(look) 드물게 행동하라(act)'. 매일(또는 최소 2주마다) 모니터링하되 상대 톨러런스 밴드(원래 비중의 약 20%, 즉 5/25 룰)에 닿을 때만 거래. 1992–2004 롤링 5년 분석에서 넓은(5%) 밴드가 좁은(1–2%) 밴드보다 거래비용 차감 후 연 0.30–0.40%p 우월하고 리밸런싱 이벤트는 8–12회 → 3–4회로 감소.",
+  "relevance": "휩쏘 약점에 가장 실무적인 처방. '매일 관찰'은 떨어지는 칼날 바닥 부근의 매수 기회를 놓치지 않게 하고, '넓은 상대 밴드'는 횡보 구간의 잦은 미세 트레이드(휩쏘 비용)를 직접 제거한다 — 즉 모니터링 빈도와 거래 빈도를 분리하는 것이 핵심."
+ },
+ {
+  "cluster": "no-trade-bands",
+  "title": "Best Practices for Portfolio Rebalancing",
+  "authors": "Colleen M. Jaconetti, Francis M. Kinniry Jr. & Yan Zilbering",
+  "year": "2010 (2010년 7월)",
+  "venue": "Vanguard Research 백서, The Vanguard Group (검증됨: 2010년 7월 발간) — 주의: 동료심사 학술지가 아닌 업계 리서치 백서",
+  "keyClaim": "'보편적으로 최적인 리밸런싱 전략은 없다'. 월/분기/연 리밸런싱 간 위험조정수익 차이는 유의하지 않으므로, 세금·거래비용·노동비용을 감안하면 빈도는 낮추고 밴드는 합리적으로 넓게(예: 연 1회 점검 + 적당한 톨러런스) 두는 것이 현실적 최선. 단, 정기 리밸런싱은 변동성(위험)을 의미 있게 낮춘다.",
+  "relevance": "휩쏘 비용에 대한 실무 합의의 정리. 더 자주·더 촘촘히 리밸런싱해도 위험조정수익이 개선되지 않으므로, 50:50 ±10% 같은 넓은 밴드 + 저빈도 점검이 거래비용 잡음을 줄이는 합리적 디폴트임을 뒷받침."
+ },
+ {
+  "cluster": "trend-overlay",
+  "title": "A Quantitative Approach to Tactical Asset Allocation",
+  "authors": "Mebane T. Faber",
+  "year": "2007",
+  "venue": "The Journal of Wealth Management, Spring 2007, Vol. 9, No. 4, pp. 69-79 (SSRN 962461)",
+  "keyClaim": "단순한 10개월(≈200일) 이동평균 타이밍 규칙 — 가격이 10개월 SMA 위면 보유, 아래면 단기 국채(T-bill)로 회피 — 만으로 매수후보유와 유사한 수익률을 내면서 변동성과 최대낙폭(drawdown)을 큰 폭으로 줄인다. 미국 주식에서 인샘플 검증 후 20여 개 국내외·다자산 시장에서 아웃오브샘플로도 위험조정수익이 개선됨을 보였다. (월간 신호를 써서 일간 휩쏘·세금·회전율을 의도적으로 낮춤)",
+  "relevance": "'계단식 우하향'에서 가격이 장기 이평 아래로 지속 이탈하면 규칙적으로 주식을 비우고 국채로 이동 → 정적비중이 칼날을 계속 매수해 현금쿠션을 소진하는 정확히 그 약점을 차단한다. 월간(10개월) 신호 채택은 밴드 부근 일간 휩쏘를 줄이는 직접적 설계 선택이다."
+ },
+ {
+  "cluster": "trend-overlay",
+  "title": "Time Series Momentum",
+  "authors": "Tobias J. Moskowitz, Yao Hua Ooi, Lasse Heje Pedersen",
+  "year": "2012",
+  "venue": "Journal of Financial Economics, Vol. 104, No. 2, pp. 228-250 (DOI 10.1016/j.jfineco.2011.11.003)",
+  "keyClaim": "주가지수·통화·원자재·채권 선물 58개 유동자산 전반에서 1~12개월 시계열 모멘텀(자기 과거수익률이 양이면 롱, 음이면 숏)이 유의한 초과수익을 내며, 장기(12개월 이상)에서는 부분 반전된다. 전 자산군 분산 TSMOM 포트폴리오는 표준 자산가격 요인 노출이 작고 '극단적 시장(extreme markets)'에서 가장 좋은 성과를 낸다 — 즉 롱변동성/스트래들형 페이오프.",
+  "relevance": "정적비중의 오목·역추세 페이오프와 정반대인 볼록·추세순응 페이오프를 학술적으로 정립. 지속 하락(음의 시계열 모멘텀)에서 숏/디리스킹 신호를 제공하므로, 리밸런싱 매수를 보류시키는 오버레이의 이론적 근거가 된다. '극단 시장에서 최고' 성질이 계단하락 구간 방어에 직결."
+ },
+ {
+  "cluster": "trend-overlay",
+  "title": "Risk Premia Harvesting Through Dual Momentum",
+  "authors": "Gary Antonacci",
+  "year": "2017 (NAAIM Founders Award 수상 원본 2012)",
+  "venue": "Journal of Management & Entrepreneurship, Vol. 2, pp. 27-55 (SSRN 2042750). 동일 개념의 단행본: 'Dual Momentum Investing', McGraw-Hill, 2014",
+  "keyClaim": "상대 모멘텀(cross-sectional, 자산 간 상대강도)과 절대 모멘텀(absolute/time-series, 자기 과거수익률 vs 무위험수익률)을 결합한 '듀얼 모멘텀'. 상대 모멘텀은 수익을 높이고, 절대 모멘텀은 변동성·낙폭을 크게 줄이며, 둘을 합칠 때 최선의 위험조정 성과를 낸다.",
+  "relevance": "'절대 모멘텀' 레그가 곧 디리스킹 스위치다 — 자산의 12개월 수익이 T-bill 이하로 떨어지면 안전자산으로 이동해 지속하락에서 칼날 매수를 멈춘다. 정적비중의 contrarian 매수를 '추세가 살아있을 때만' 허용하는 게이트로 쓰기에 가장 직접적인 하이브리드 설계 청사진을 제공."
+ },
+ {
+  "cluster": "trend-overlay",
+  "title": "A Century of Evidence on Trend-Following Investing",
+  "authors": "Brian Hurst, Yao Hua Ooi, Lasse Heje Pedersen",
+  "year": "2017",
+  "venue": "The Journal of Portfolio Management, Fall 2017, Vol. 44, No. 1, pp. 15-29 (DOI 10.3905/jpm.2017.44.1.015)",
+  "keyClaim": "1880~2016년 67개 시장에 대해 1·3·12개월 시계열 모멘텀의 등가중 결합을 검증 — 1880년 이후 모든 10년 구간에서 추세추종이 전통자산과 낮은 상관으로 양의 평균수익을 냈고, 60/40 포트폴리오의 최대 낙폭 10개 위기 중 8개에서 양의 수익('crisis alpha')을 기록했다.",
+  "relevance": "trend-overlay의 방어가 단일 표본·단일 룩백의 우연이 아니라 1세기·다시장에서 견고함을 입증. 특히 60/40의 최악 낙폭(계단식 하락의 극단형)에서 추세가 방어했다는 점이 정적비중의 핵심 약점을 직접 보완한다. 1/3/12개월 다기간 앙상블은 단일 임계선 휩쏘를 평활화하는 처방."
+ },
+ {
+  "cluster": "alternatives — 동적배분 대안",
+  "title": "Volatility-Managed Portfolios",
+  "authors": "Alan Moreira, Tyler Muir",
+  "year": "2017",
+  "venue": "The Journal of Finance, 72(4), 1611–1644 (NBER WP 22208, 2016)",
+  "keyClaim": "전월 실현분산의 역수로 노출을 스케일링하면 변동성이 높을 때 위험을 줄여 알파·샤프비율을 개선. 대규모 시장 손실은 고변동성 국면에 집중되며, 이 전략의 최악 시점이 시장 폭락과 겹치지 않아 위기를 회피한다.",
+  "relevance": "계단식 우하향 완화의 핵심 메커니즘. 대형 드로다운은 고변동성과 동반(레버리지 효과)하므로, 변동성 신호로 추세 하락 초기에 자동 디리스킹 → 쿠션 소진 전 노출 축소. constant-mix가 '추가 매수'하는 바로 그 국면에서 '매도'하는 방향성이 정반대."
+ },
+ {
+  "cluster": "alternatives — 동적배분 대안",
+  "title": "The Impact of Volatility Targeting",
+  "authors": "Campbell R. Harvey, Edward Hoyle, Russell Korgaonkar, Sandy Rattray, Matthew Sargaison, Otto Van Hemert",
+  "year": "2018",
+  "venue": "The Journal of Portfolio Management, 45(1), 14–33",
+  "keyClaim": "변동성 타게팅의 샤프비율 개선은 주식·크레딧 등 '리스크 자산'에서만 유의(레버리지 효과 기인)하고 채권·통화·원자재에서는 미미. 그러나 모든 자산군에서 극단적(꼬리) 수익률 발생 확률을 낮춰 드로다운을 줄인다.",
+  "relevance": "변동성 타게팅의 약점 보호(꼬리위험·드로다운 축소)는 견고하나 초과수익 개선은 자산 의존적임을 실증. 계단하락 파산 완화는 자산군 무관하게 작동하지만, '공짜 점심'이 아니라 비대칭적 효과임을 보여주는 균형 잡힌 증거."
+ },
+ {
+  "cluster": "alternatives — 동적배분 대안",
+  "title": "On the Properties of Equally-Weighted Risk Contributions Portfolios",
+  "authors": "Sébastien Maillard, Thierry Roncalli, Jérôme Teiletche",
+  "year": "2010",
+  "venue": "The Journal of Portfolio Management, 36(4), 60–70",
+  "keyClaim": "각 자산의 위험기여도를 동일화하는 ERC(리스크 패리티) 포트폴리오의 이론적 성질을 도출. 변동성은 최소분산과 동일가중 포트폴리오 사이에 위치하며 분산효과를 ex-ante로 극대화.",
+  "relevance": "50:50 자본비중이 사실은 주식에 위험이 집중된 구조임을 드러냄. 위험기여 균등화로 주식 한 자산의 계단하락이 전체 손실에 기여하는 비중을 낮춰 '단일자산 추세하락 파산' 민감도를 구조적으로 완화하는 대안 프레임."
+ },
+ {
+  "cluster": "alternatives — 동적배분 대안",
+  "title": "Risk Parity Portfolios: Efficient Portfolios Through True Diversification",
+  "authors": "Edward Qian",
+  "year": "2005",
+  "venue": "PanAgora Asset Management, 백서(white paper), Boston",
+  "keyClaim": "'risk parity' 용어를 처음 사용. 핵심 명제는 위험기여도(risk contribution)가 손실기여도(loss contribution)의 정확한 선행지표라는 것 — 60/40(혹은 50/50)은 자본상 균형이나 위험상 주식에 집중. 손실기여를 균등화하면 개별자산 대형손실의 충격을 제한.",
+  "relevance": "계단하락 파산을 '위험/손실 기여' 관점에서 진단·해소하는 이론적 기반. constant-mix의 50:50이 왜 추세 하락에서 취약한지(주식이 손실의 대부분을 기여)를 설명하고, 위험균등 재배분을 처방."
+ },
+ {
+  "cluster": "alternatives — 동적배분 대안",
+  "title": "Optimal Mean Reversion Trading with Transaction Costs and Stop-Loss Exit",
+  "authors": "Tim Leung, Xin Li",
+  "year": "2015",
+  "venue": "International Journal of Theoretical and Applied Finance, 18(3), 1550020 (저서: World Scientific, 2016)",
+  "keyClaim": "Ornstein-Uhlenbeck 과정 하에서 거래비용과 스톱로스를 내재한 최적 이중정지(double stopping) 문제로 매수·청산 가격구간을 엄밀히 도출. 진입영역은 스톱로스 수준보다 엄격히 위에 있는 유계 가격구간으로 특징지어짐.",
+  "relevance": "두 약점을 동시에 직접 다룸: (1) 거래비용을 내재해 최적 무거래 밴드를 '비용만큼 더 넓게' 설정 → 밴드 부근 휩쏘·거래잡음 억제, (2) 스톱로스 청산 조항으로 평균회귀가 실패(구조적 추세 하락으로 레짐 전환)할 때 강제 이탈 → 떨어지는 칼날 매수의 파산을 차단. constant-mix의 임의 ±10% 밴드를 '최적·비용인지' 밴드로 대체하는 학술적 처방."
+ },
+ {
+  "cluster": "alternatives — 동적배분 대안",
+  "title": "Who Should Buy Portfolio Insurance?",
+  "authors": "Hayne E. Leland",
+  "year": "1980",
+  "venue": "The Journal of Finance, 35(2), 581–594 (OBPI 원형: Leland & Rubinstein, 1976)",
+  "keyClaim": "옵션기반 포트폴리오 보험(OBPI)의 이론적 토대. 보호풋(또는 합성풋)으로 하방을 행사가에서 절단하는 볼록 페이오프를 구성, 평균보다 위험회피적이거나 시장 대비 낙관적인 투자자에게 보험 매입이 합리적임을 제시.",
+  "relevance": "계단하락 파산의 '결정적' 해법 — 풋이 행사가 이하 하락을 무한정 절단하므로 쿠션의 개방형 소진이 발생하지 않고 비용이 사전에 확정. 정적(상장)풋은 보유만 하면 되어 횡보 휩쏘 거래잡음이 없음. 단 합성복제(Leland-Rubinstein 동적 헤지)는 휩쏘·갭위험을 재도입(1987 폭락 실패)."
+ }
+]

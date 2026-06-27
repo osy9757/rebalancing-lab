@@ -1,0 +1,329 @@
+{
+  "generatedAt": "2026-06-27",
+  "tickers": [
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "category": "반도체·시클리컬",
+      "hypo": "high",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron",
+      "category": "반도체·시클리컬",
+      "hypo": "high",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "category": "반도체·시클리컬",
+      "hypo": "high",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "category": "반도체·시클리컬",
+      "hypo": "high",
+      "start": "1991-12-13",
+      "end": "2026-06-26",
+      "count": 8694
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "category": "반도체·시클리컬",
+      "hypo": "mid",
+      "start": "1999-01-22",
+      "end": "2026-06-26",
+      "count": 6899
+    },
+    {
+      "symbol": "XOM",
+      "name": "ExxonMobil",
+      "category": "에너지",
+      "hypo": "high",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "CVX",
+      "name": "Chevron",
+      "category": "에너지",
+      "hypo": "high",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "OXY",
+      "name": "Occidental",
+      "category": "에너지",
+      "hypo": "high",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "BAC",
+      "name": "Bank of America",
+      "category": "금융",
+      "hypo": "high",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "C",
+      "name": "Citigroup",
+      "category": "금융",
+      "hypo": "high",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "GS",
+      "name": "Goldman Sachs",
+      "category": "금융",
+      "hypo": "high",
+      "start": "1999-05-04",
+      "end": "2026-06-26",
+      "count": 6829
+    },
+    {
+      "symbol": "JPM",
+      "name": "JPMorgan",
+      "category": "금융",
+      "hypo": "mid",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "BA",
+      "name": "Boeing",
+      "category": "산업재·소재",
+      "hypo": "high",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "CAT",
+      "name": "Caterpillar",
+      "category": "산업재·소재",
+      "hypo": "mid",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "F",
+      "name": "Ford",
+      "category": "산업재·소재",
+      "hypo": "high",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "FCX",
+      "name": "Freeport-McMoRan",
+      "category": "산업재·소재",
+      "hypo": "high",
+      "start": "1995-07-10",
+      "end": "2026-06-26",
+      "count": 7793
+    },
+    {
+      "symbol": "NEM",
+      "name": "Newmont (금광)",
+      "category": "산업재·소재",
+      "hypo": "high",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "category": "변동성 성장주",
+      "hypo": "mid",
+      "start": "2010-06-29",
+      "end": "2026-06-26",
+      "count": 4023
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "category": "변동성 성장주",
+      "hypo": "mid",
+      "start": "2002-05-23",
+      "end": "2026-06-26",
+      "count": 6062
+    },
+    {
+      "symbol": "META",
+      "name": "Meta",
+      "category": "변동성 성장주",
+      "hypo": "mid",
+      "start": "2012-05-18",
+      "end": "2026-06-26",
+      "count": 3546
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple",
+      "category": "변동성 성장주",
+      "hypo": "mid",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "category": "변동성 성장주",
+      "hypo": "low",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "SMH",
+      "name": "반도체 ETF",
+      "category": "테마 ETF",
+      "hypo": "high",
+      "start": "2000-06-05",
+      "end": "2026-06-26",
+      "count": 6554
+    },
+    {
+      "symbol": "XLE",
+      "name": "에너지 섹터 ETF",
+      "category": "테마 ETF",
+      "hypo": "high",
+      "start": "1998-12-22",
+      "end": "2026-06-26",
+      "count": 6919
+    },
+    {
+      "symbol": "GDX",
+      "name": "금광 ETF",
+      "category": "테마 ETF",
+      "hypo": "high",
+      "start": "2006-05-22",
+      "end": "2026-06-26",
+      "count": 5056
+    },
+    {
+      "symbol": "ARKK",
+      "name": "ARK 혁신 ETF",
+      "category": "테마 ETF",
+      "hypo": "high",
+      "start": "2014-10-31",
+      "end": "2026-06-26",
+      "count": 2929
+    },
+    {
+      "symbol": "KWEB",
+      "name": "중국 인터넷 ETF",
+      "category": "테마 ETF",
+      "hypo": "high",
+      "start": "2013-08-01",
+      "end": "2026-06-26",
+      "count": 3245
+    },
+    {
+      "symbol": "IWM",
+      "name": "러셀2000 소형주 ETF",
+      "category": "테마 ETF",
+      "hypo": "mid",
+      "start": "2000-05-26",
+      "end": "2026-06-26",
+      "count": 6559
+    },
+    {
+      "symbol": "XBI",
+      "name": "바이오텍 ETF",
+      "category": "테마 ETF",
+      "hypo": "high",
+      "start": "2006-02-06",
+      "end": "2026-06-26",
+      "count": 5129
+    },
+    {
+      "symbol": "KO",
+      "name": "Coca-Cola",
+      "category": "방어·저변동성",
+      "hypo": "low",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "PG",
+      "name": "Procter & Gamble",
+      "category": "방어·저변동성",
+      "hypo": "low",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "category": "방어·저변동성",
+      "hypo": "low",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "WMT",
+      "name": "Walmart",
+      "category": "방어·저변동성",
+      "hypo": "low",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "SPY",
+      "name": "S&P 500 ETF",
+      "category": "브로드 베이스라인",
+      "hypo": "low",
+      "start": "1993-01-29",
+      "end": "2026-06-26",
+      "count": 8409
+    },
+    {
+      "symbol": "QQQ",
+      "name": "Nasdaq 100 ETF",
+      "category": "브로드 베이스라인",
+      "hypo": "low",
+      "start": "1999-03-10",
+      "end": "2026-06-26",
+      "count": 6867
+    },
+    {
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway B",
+      "category": "브로드 베이스라인",
+      "hypo": "low",
+      "start": "1996-05-09",
+      "end": "2026-06-26",
+      "count": 7581
+    }
+  ]
+}

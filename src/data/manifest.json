@@ -1,0 +1,77 @@
+{
+  "generatedAt": "2026-06-27",
+  "tickers": [
+    {
+      "symbol": "SPY",
+      "name": "S&P 500 ETF",
+      "category": "ETF",
+      "start": "1993-01-29",
+      "end": "2026-06-26",
+      "count": 8409
+    },
+    {
+      "symbol": "QQQ",
+      "name": "Nasdaq 100 ETF",
+      "category": "ETF",
+      "start": "1999-03-10",
+      "end": "2026-06-26",
+      "count": 6867
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple",
+      "category": "STOCK",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "category": "STOCK",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "category": "STOCK",
+      "start": "1999-01-22",
+      "end": "2026-06-26",
+      "count": 6899
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "category": "STOCK",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "KO",
+      "name": "Coca-Cola",
+      "category": "STOCK",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "category": "STOCK",
+      "start": "1990-01-02",
+      "end": "2026-06-26",
+      "count": 9188
+    },
+    {
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway B",
+      "category": "STOCK",
+      "start": "1996-05-09",
+      "end": "2026-06-26",
+      "count": 7581
+    }
+  ]
+}
